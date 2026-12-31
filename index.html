@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ヘラコ（Herako）｜公式メディアハブ</title>
+<meta name="description" content="ヘラコ（Herako）が個人で運営する日本語の3サイト（ヘラコの経済散歩・いま話題ランキング・アプリランキング）の公式メディアハブ。各サイトの入口、更新スケジュール、編集方針・出典、訂正窓口をまとめています。">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://cjayjj872-cell.github.io/">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="ヘラコ（Herako）公式メディアハブ">
+<meta property="og:title" content="ヘラコ（Herako）｜公式メディアハブ">
+<meta property="og:description" content="日本の「経済・話題・アプリ」を確認できた情報と出典でまとめる3サイトの入口。更新スケジュール、編集方針・出典、訂正窓口。">
+<meta property="og:url" content="https://cjayjj872-cell.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@herako_jp">
+<meta name="twitter:title" content="ヘラコ（Herako）｜公式メディアハブ">
+<meta name="twitter:description" content="日本の「経済・話題・アプリ」を確認できた情報と出典でまとめる3サイトの入口。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cjayjj872-cell.github.io/#organization",
+      "name": "ヘラコ（Herako）",
+      "alternateName": ["ヘラコ", "Herako"],
+      "url": "https://cjayjj872-cell.github.io/",
+      "description": "個人のペンネーム「ヘラコ（Herako）」による1人運営の日本語メディア。経済・話題・アプリの3サイトを公開している。",
+      "sameAs": [
+        "https://herako-keizai.pages.dev",
+        "https://ima-wadai.pages.dev",
+        "https://appli-rank.pages.dev",
+        "https://x.com/herako_jp",
+        "https://github.com/cjayjj872-cell",
+        "https://github.com/cjayjj872-cell/herako-media"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cjayjj872-cell.github.io/#website",
+      "url": "https://cjayjj872-cell.github.io/",
+      "name": "ヘラコ（Herako）公式メディアハブ",
+      "inLanguage": "ja",
+      "publisher": { "@id": "https://cjayjj872-cell.github.io/#organization" }
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f7f5;
+    --panel: #ffffff;
+    --text: #1b1f1d;
+    --muted: #5b6360;
+    --line: #dfe4e1;
+    --accent: #0f766e;
+    --accent-soft: #e6f2f0;
+    --eco: #0f766e;
+    --trend: #c2410c;
+    --app: #1d4ed8;
+    --shadow: 0 1px 2px rgba(16, 24, 22, .06), 0 6px 18px rgba(16, 24, 22, .06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111513;
+      --panel: #1a201d;
+      --text: #e8ecea;
+      --muted: #9aa5a0;
+      --line: #2b342f;
+      --accent: #4ecdc0;
+      --accent-soft: #16302c;
+      --eco: #4ecdc0;
+      --trend: #fb923c;
+      --app: #93c5fd;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+    line-height: 1.75;
+    font-size: 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 18px 44px; }
+  header.hero { padding: 8px 2px 20px; }
+  .brand {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 700; letter-spacing: .08em;
+    color: var(--accent); background: var(--accent-soft);
+    padding: 4px 12px; border-radius: 999px;
+  }
+  h1 { font-size: 28px; line-height: 1.35; margin: 14px 0 8px; letter-spacing: .01em; }
+  .lead { margin: 0; color: var(--muted); font-size: 15.5px; }
+  h2 {
+    font-size: 14px; letter-spacing: .1em; color: var(--muted);
+    margin: 30px 0 12px; font-weight: 700;
+  }
+  .cards { display: grid; gap: 14px; }
+  a.card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--panel); border: 1px solid var(--line);
+    border-left: 5px solid var(--accent);
+    border-radius: 14px; padding: 16px 18px;
+    box-shadow: var(--shadow);
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  a.card:hover, a.card:focus-visible { transform: translateY(-2px); border-color: var(--accent); }
+  a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  a.card.eco { border-left-color: var(--eco); }
+  a.card.trend { border-left-color: var(--trend); }
+  a.card.app { border-left-color: var(--app); }
+  .card .name { font-size: 18.5px; font-weight: 700; margin: 0 0 4px; }
+  .card .name .arrow { font-size: 14px; color: var(--muted); margin-left: 4px; }
+  .card .desc { margin: 0 0 10px; font-size: 14.5px; color: var(--text); }
+  .card .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+  .card .meta .url { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .tag {
+    display: inline-block; font-size: 12px; font-weight: 600; line-height: 1.6;
+    padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent);
+  }
+  .tag.trend { color: var(--trend); background: rgba(194, 65, 12, .13); }
+  .tag.app { color: var(--app); background: rgba(29, 78, 216, .12); }
+  @media (prefers-color-scheme: dark) {
+    .tag.trend { background: rgba(251, 146, 60, .18); }
+    .tag.app { background: rgba(147, 197, 253, .18); }
+  }
+  ul.links {
+    list-style: none; margin: 0; padding: 0;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+    box-shadow: var(--shadow); overflow: hidden;
+  }
+  ul.links li + li { border-top: 1px solid var(--line); }
+  ul.links a {
+    display: flex; align-items: baseline; gap: 10px; justify-content: space-between;
+    padding: 12px 16px; color: var(--text); text-decoration: none; font-size: 15px;
+  }
+  ul.links a:hover, ul.links a:focus-visible { background: var(--accent-soft); }
+  ul.links a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  ul.links .label { font-weight: 600; }
+  ul.links .sub { display: block; font-size: 12.5px; color: var(--muted); font-weight: 400; margin-top: 1px; }
+  ul.links .host { font-size: 12.5px; color: var(--muted); white-space: nowrap; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  footer {
+    margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line);
+    font-size: 13px; color: var(--muted);
+  }
+  footer p { margin: 0 0 8px; }
+  footer .copy { margin-top: 14px; font-size: 12px; }
+  @media (max-width: 420px) {
+    h1 { font-size: 24px; }
+    .wrap { padding: 22px 14px 36px; }
+    ul.links a { padding: 11px 13px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <span class="brand">HERAKO 公式メディアハブ</span>
+    <h1>ヘラコ（Herako）</h1>
+    <p class="lead">日本の「経済・話題・アプリ」を、確認できた情報と出典でまとめる3つの日本語サイトを、個人のペンネーム「ヘラコ（Herako）」で運営しています。</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="sites">
+      <h2 id="sites">運営サイト</h2>
+      <div class="cards">
+        <a class="card eco" href="https://herako-keizai.pages.dev">
+          <p class="name">ヘラコの経済散歩 <span class="arrow">→</span></p>
+          <p class="desc">証券アナリストレポートと決算短信・IR の一次資料を、数字で読む個人運営のリサーチ・アーカイブ。</p>
+          <div class="meta">
+            <span>毎日 1 本（目安 <strong>09:30 JST</strong>）</span>
+            <span class="url">herako-keizai.pages.dev</span>
+          </div>
+        </a>
+
+        <a class="card trend" href="https://ima-wadai.pages.dev">
+          <p class="name">いま話題ランキング <span class="arrow">→</span></p>
+          <p class="desc">日本で話題の出来事を、確認できた事実と出典つきで Top 10 にまとめるトピックランキング。</p>
+          <div class="meta">
+            <span class="tag trend">朝号・夜号</span>
+            <span>毎日 <strong>10:30 / 20:30 JST</strong></span>
+            <span class="url">ima-wadai.pages.dev</span>
+          </div>
+        </a>
+
+        <a class="card app" href="https://appli-rank.pages.dev">
+          <p class="name">アプリランキング <span class="arrow">→</span></p>
+          <p class="desc">App Store 日本版の無料ランキング（5 カテゴリ）と、評価・レビューの分析。</p>
+          <div class="meta">
+            <span>毎日 <strong>11:30 JST</strong> ごろ</span>
+            <span class="url">appli-rank.pages.dev</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section aria-labelledby="official">
+      <h2 id="official">公式アカウント・編集方針・お問い合わせ</h2>
+      <ul class="links">
+        <li>
+          <a href="https://x.com/herako_jp" rel="noopener">
+            <span><span class="label">X（更新情報）</span><span class="sub">@herako_jp — 各サイトの更新・注目記事</span></span>
+            <span class="host">x.com/herako_jp</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/cjayjj872-cell" rel="noopener">
+            <span><span class="label">GitHub（@cjayjj872-cell）</span><span class="sub">公開リポジトリ一覧</span></span>
+            <span class="host">github.com</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/cjayjj872-cell/herako-media" rel="noopener">
+            <span><span class="label">編集方針・データ出典</span><span class="sub">herako-media — 調査方法・AI 活用の透明性・参照先</span></span>
+            <span class="host">herako-media</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/cjayjj872-cell/herako-media/issues" rel="noopener">
+            <span><span class="label">訂正・お問い合わせ（Issues）</span><span class="sub">誤りのご指摘・訂正／削除のご依頼はこちら</span></span>
+            <span class="host">Issues</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>運営について: 個人のペンネーム「ヘラコ（Herako）」による 1 人運営です。会社・法人ではなく、企業・報道機関・アプリストアとの提携や資本関係はありません。掲載の順位や内容について、企業・団体から依頼や金銭を受け取ることはありません。</p>
+    <p>記事の整理・下書き・表やグラフの作成には AI を補助として使うことがありますが、数値・出典・日付・固有名詞は公開資料に当たって確認し、最終的な編集と公開は人が行います。</p>
+    <p>3 サイトはいずれも情報の整理・記録・キュレーションを目的とするメディアであり、投資助言・売買の推奨、法律・税務・会計の専門的助言ではありません。重要な数字は各記事の出典から一次資料をご確認ください。</p>
+    <p class="copy">© 2026 ヘラコ（Herako）</p>
+  </footer>
+</div>
+</body>
+</html>
