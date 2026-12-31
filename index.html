@@ -153,6 +153,25 @@
   }
   footer p { margin: 0 0 8px; }
   footer .copy { margin-top: 14px; font-size: 12px; }
+  .pickup-issue { font-size: 12.5px; font-weight: 700; color: var(--trend); margin: 0 0 8px; letter-spacing: .02em; }
+  ol.pickup { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  ol.pickup li {
+    display: flex; gap: 12px; align-items: flex-start;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+    padding: 12px 14px; box-shadow: var(--shadow);
+  }
+  ol.pickup .pk-rank {
+    flex: none; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 15px; font-weight: 700; color: var(--trend); margin: 1px 0 0;
+  }
+  ol.pickup .pk-body { min-width: 0; }
+  ol.pickup .pk-title { margin: 0 0 3px; font-size: 15px; font-weight: 700; line-height: 1.5; }
+  ol.pickup .pk-title a { color: var(--text); text-decoration: none; }
+  ol.pickup .pk-title a:hover, ol.pickup .pk-title a:focus-visible { text-decoration: underline; }
+  ol.pickup .pk-desc { margin: 0 0 5px; font-size: 13.5px; color: var(--text); line-height: 1.65; }
+  ol.pickup .pk-meta { margin: 0; font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  ol.pickup .pk-meta a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  ol.pickup .pk-meta a:hover, ol.pickup .pk-meta a:focus-visible { text-decoration: underline; }
   @media (max-width: 420px) {
     h1 { font-size: 24px; }
     .wrap { padding: 22px 14px 36px; }
@@ -169,6 +188,37 @@
   </header>
 
   <main>
+    <section aria-labelledby="latest">
+      <h2 id="latest">いま話題ランキング 最新号のピックアップ</h2>
+      <p class="pickup-issue">2026年12月31日 夜号（46号）・ 20:30 JST 更新</p>
+      <ol class="pickup">
+        <li>
+          <p class="pk-rank">01</p>
+          <div class="pk-body">
+            <p class="pk-title"><a href="https://ima-wadai.pages.dev/topics/kouhaku-kyokujun-2026" rel="noopener">紅白歌合戦 開幕 ミセス大森「上を向いて歩こう」 吉田拓郎は22時台 中島みゆき・稲葉浩志も</a></p>
+            <p class="pk-desc">こたつ寸劇と名曲メドレーで開幕。ミセスの大森元貴が「上を向いて歩こう」、芦田愛菜が15年ぶりに「マル・マル・モリ・モリ！」を披露。吉田拓郎は22時台、大トリは2年連続のミセス。</p>
+            <p class="pk-meta"><span>出典: <a href="https://news.web.nhk/newsweb/na/nd-20261231de99618" rel="noopener">NHKニュース</a> ／ <a href="https://www.oricon.co.jp/news/2503603/full/" rel="noopener">ORICON NEWS</a> ／ <a href="https://www.sankei.com/article/20261231-VAULG256RRKZLFNT2BRRC6VAMI/" rel="noopener">産経ニュース</a></span><a href="https://ima-wadai.pages.dev/topics/kouhaku-kyokujun-2026" rel="noopener">→ 詳細を見る</a></p>
+          </div>
+        </li>
+        <li>
+          <p class="pk-rank">02</p>
+          <div class="pk-body">
+            <p class="pk-title"><a href="https://ima-wadai.pages.dev/topics/nenmatsu-kanpa-1226-kouhuku" rel="noopener">気象庁 元日大雪 第5報 北陸は3日間で100センチ 空の便32便欠航 初日の出は関東・東海</a></p>
+            <p class="pk-desc">元日から2日は強い冬型。北陸は3日朝までの24時間で100センチ、最大瞬間風速35メートル、波は7メートル。空の便は31日だけで32便が欠航し、新幹線も元日〜2日の運休の可能性。</p>
+            <p class="pk-meta"><span>出典: <a href="https://www.jma.go.jp/jma/press/2612/31b/20261231.html" rel="noopener">気象庁</a> ／ <a href="https://www.kyoto-np.co.jp/articles/-/1853634" rel="noopener">京都新聞</a> ／ <a href="https://newsdig.tbs.co.jp/articles/-/3191490" rel="noopener">TBS NEWS DIG</a></span><a href="https://ima-wadai.pages.dev/topics/nenmatsu-kanpa-1226-kouhuku" rel="noopener">→ 詳細を見る</a></p>
+          </div>
+        </li>
+        <li>
+          <p class="pk-rank">03</p>
+          <div class="pk-body">
+            <p class="pk-title"><a href="https://ima-wadai.pages.dev/topics/noto-hantou-jishin-3nen" rel="noopener">能登半島地震3年 770人死亡 志賀原発30キロ圏の全半壊1万4000件 元日追悼式 高市首相は欠席</a></p>
+            <p class="pk-desc">元日で3年。石川・新潟・富山の3県で災害関連死を含め770人、奥能登豪雨で21人が犠牲に。志賀原発30キロ圏の全半壊は約1万4000件、約1万2000人が仮設住宅で暮らす。</p>
+            <p class="pk-meta"><span>出典: <a href="https://news.yahoo.co.jp/articles/5cad3ac02e6a6494b30a2a229becb9c7bfaebfe4" rel="noopener">共同通信</a> ／ <a href="https://www.sankei.com/article/20261231-OO6KZ3BP4NJ7TAF2NN6UA4NWPY/" rel="noopener">産経ニュース</a> ／ <a href="https://www.chunichi.co.jp/article/1357862" rel="noopener">北陸中日新聞</a></span><a href="https://ima-wadai.pages.dev/topics/noto-hantou-jishin-3nen" rel="noopener">→ 詳細を見る</a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
     <section aria-labelledby="sites">
       <h2 id="sites">運営サイト</h2>
       <div class="cards">
